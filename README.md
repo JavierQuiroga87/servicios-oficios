@@ -1,6 +1,13 @@
 # servicios-oficios
 Cotizacion de Oficios para Trabajos Particulares o para empresas
 
+servicios-oficios/
+├── index.html
+├── css/
+│   └── styles.css
+└── js/
+    └── app.js
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
